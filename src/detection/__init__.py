@@ -1,1 +1,1 @@
-"""Detection engines for fraud scoring"""
+# Detection package
