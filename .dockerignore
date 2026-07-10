@@ -1,0 +1,44 @@
+# Git
+.git
+.gitignore
+
+# CI/CD
+.github
+
+# Python cache
+__pycache__
+*.py[cod]
+*.so
+*.pyc
+.pytest_cache
+.coverage
+coverage.xml
+.mypy_cache
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Tests
+tests/
+
+# Dev tooling
+.vscode/
+.idea/
+*.log
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Docs
+docs/
+
+# Scripts
+scripts/
+
+# Model files (large binaries)
+*.pkl
+*.joblib

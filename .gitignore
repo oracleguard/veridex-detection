@@ -2,12 +2,16 @@ __pycache__/
 *.py[cod]
 *.so
 .env
+.env.*
+!.env.example
 .vscode/
 .idea/
 *.log
 .pytest_cache/
 .coverage
+coverage.xml
 *.pkl
+*.joblib
 build/
 dist/
 *.egg-info/
