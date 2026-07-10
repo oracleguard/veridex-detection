@@ -1,7 +1,7 @@
 # Veridex Detection Engine
 
 Unified fraud detection system combining:
-- **LedgerLens** wash trading detection (Benford's Law + ML)
+- Wash trading detection (Benford's Law + ML)
 - **Veridex** oracle integrity scoring (Graph analysis + Causal AI)
 
 ## Stack
